@@ -1,4 +1,4 @@
-# 💫 Hi, I'm Mashaal Khan!
+# 💫 Hi, it's me Mashaal Khan!
 
 ### Aspiring Software Developer | BS Artificial Intelligence Student
 
