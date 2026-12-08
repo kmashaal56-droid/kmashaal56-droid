@@ -1,5 +1,7 @@
 # 💫 Hi, it's me Mashaal Khan!
 
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=kmashaal56-droid&label=Profile%20views&color=0e75b6&style=flat" alt="kmashaal56-droid" /> </p>
+
 ### Aspiring Software Developer | BS Artificial Intelligence Student
 
 👋 Welcome to my GitHub profile!
@@ -60,7 +62,6 @@ Explore my repositories:
 [![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white)](https://tiktok.com/@mashaal_khan8)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kmashaal56@gmail.com)
 
-📧 **Email:** kmashaal56@gmail.com
 
 ---
 
